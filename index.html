@@ -4,9 +4,55 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Rats Companion is a fan-made toolkit for Maze Rats players and referees. Roll for monsters, treasure, spells, and more on Android or the web.">
+    <meta name="author" content="Francesco Vasco">
+    <meta name="keywords" content="Maze Rats, Rats Companion, tabletop RPG, RPG toolkit, random tables, spell generator, dungeon generator">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#151812">
+    <meta name="color-scheme" content="dark">
+    <meta name="format-detection" content="telephone=no">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Rats Companion">
+    <meta property="og:title" content="Rats Companion | A fan-made toolkit for Maze Rats">
+    <meta property="og:description" content="Roll up your next adventure. Generate dungeons, spells, and memorable characters for Maze Rats on Android or the web.">
+    <meta property="og:url" content="https://fvasco.github.io/ratscompanion/">
+    <meta property="og:image" content="https://fvasco.github.io/ratscompanion/header.webp">
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="500">
+    <meta property="og:image:type" content="image/webp">
+    <meta property="og:image:alt" content="Rats Companion in a fantasy landscape">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Rats Companion | A fan-made toolkit for Maze Rats">
+    <meta name="twitter:description" content="Roll up your next adventure. Generate dungeons, spells, and memorable characters for Maze Rats on Android or the web.">
+    <meta name="twitter:image" content="https://fvasco.github.io/ratscompanion/header.webp">
+    <meta name="twitter:image:alt" content="Rats Companion in a fantasy landscape">
     <title>Rats Companion | A fan-made toolkit for Maze Rats</title>
-    <link rel="icon" href="favicon.ico" />
+    <link rel="canonical" href="https://fvasco.github.io/ratscompanion/">
+    <link rel="icon" href="favicon.ico" sizes="16x16 32x32">
     <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "SoftwareApplication",
+            "name": "Rats Companion",
+            "description": "A fan-made toolkit for Maze Rats players and referees.",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Android, Web",
+            "url": "https://fvasco.github.io/ratscompanion/",
+            "image": "https://fvasco.github.io/ratscompanion/header.webp",
+            "installUrl": "https://play.google.com/store/apps/details?id=io.github.fvasco.ratscompanion",
+            "sameAs": "https://ratscompanion.fsco-v-cloudflare.workers.dev/",
+            "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+            },
+            "author": {
+                "@type": "Person",
+                "name": "Francesco Vasco"
+            }
+        }
+    </script>
 </head>
 <body>
     <div class="masthead" aria-hidden="true"></div>
@@ -51,6 +97,17 @@
             <img class="share-qr" src="qrcode-share.svg" width="192" height="192" alt="QR code for the Rats Companion website">
         </section>
 
+        <section class="section contact-card" aria-labelledby="contact">
+            <div>
+                <h2 id="contact">Contact me</h2>
+                <p>Have feedback, found an issue, or want to support Rats Companion? Get in touch or make a donation.</p>
+                <span id="mail"></span>
+            </div>
+            <a class="donate-button" href="https://www.paypal.com/donate/?hosted_button_id=G9TYY7SSC3KPQ">
+                <img src="https://www.paypalobjects.com/en_GB/i/btn/btn_donate_LG.gif" alt="Donate">
+            </a>
+        </section>
+
         <section class="section prose" aria-labelledby="privacy">
             <h2 id="privacy">Privacy at a glance</h2>
             <p>No account is required. Game saves are stored locally; Android may include them in system backups. The app uses non-personalized ads.</p>
@@ -59,5 +116,10 @@
     <footer class="site-footer">
         <a href="privacy.html">Privacy Policy</a>
     </footer>
+    <script>
+        const domain = "yahoo.it";
+        const user = "fsco_v-github";
+        document.getElementById("mail").innerHTML = `<a href="mailto:${user}@${domain}">${user}@${domain}</a>`;
+    </script>
 </body>
 </html>
